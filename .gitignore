@@ -1,0 +1,6 @@
+/Rapport/build/
+/Rapport/*.aux
+/Rapport/*.log
+/Rapport/*.toc
+/Rapport/*.out
+/Rapport/*.synctex.gz
